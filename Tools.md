@@ -4,6 +4,7 @@
 * Durability: 190
 * Mining speed: 5
 * Damage: 
+* Attack speed: 
 * Harvesting level: 2
 * Enchantment value: 28
 * Repair item: Jade ingot
@@ -12,6 +13,7 @@
 * Durability: 190
 * Mining speed: 5
 * Damage: 
+* Attack speed: 
 * Harvesting level: 2
 * Enchantment value: 28
 * Repair item: Jade ingot
@@ -20,6 +22,7 @@
 * Durability: 190
 * Mining speed: 5
 * Damage: 
+* Attack speed: 
 * Harvesting level: 2
 * Enchantment value: 28
 * Repair item: Jade ingot
@@ -28,6 +31,7 @@
 * Durability: 190
 * Mining speed: 5
 * Damage: 
+* Attack speed: 
 * Harvesting level: 2
 * Enchantment value: 28
 * Repair item: Jade ingot
@@ -36,6 +40,7 @@
 * Durability: 190
 * Mining speed: 5
 * Damage: 
+* Attack speed: 
 * Harvesting level: 2
 * Enchantment value: 28
 * Repair item: Jade ingot
@@ -45,6 +50,7 @@
 * Durability: 905
 * Mining speed: 7
 * Damage: 
+* Attack speed: 
 * Harvesting level: 2
 * Enchantment value: 12
 * Repair item: Blazing ingot
@@ -53,6 +59,7 @@
 * Durability: 905
 * Mining speed: 7
 * Damage: 
+* Attack speed: 
 * Harvesting level: 2
 * Enchantment value: 12
 * Repair item: Blazing ingot
@@ -61,6 +68,7 @@
 * Durability: 905
 * Mining speed: 7
 * Damage: 
+* Attack speed: 
 * Harvesting level: 2
 * Enchantment value: 12
 * Repair item: Blazing ingot
@@ -69,6 +77,7 @@
 * Durability: 905
 * Mining speed: 7
 * Damage: 
+* Attack speed: 
 * Harvesting level: 2
 * Enchantment value: 12
 * Repair item: Blazing ingot
@@ -77,6 +86,7 @@
 * Durability: 905
 * Mining speed: 7
 * Damage: 
+* Attack speed: 
 * Harvesting level: 2
 * Enchantment value: 12
 * Repair item: Blazing ingot
@@ -86,6 +96,7 @@
 * Durability: 1718
 * Mining speed: 8
 * Damage: 
+* Attack speed: 
 * Harvesting level: 3
 * Enchantment value: 42
 * Repair item: Saphire ingot
@@ -94,6 +105,7 @@
 * Durability: 1718
 * Mining speed: 8
 * Damage: 
+* Attack speed: 
 * Harvesting level: 3
 * Enchantment value: 42
 * Repair item: Saphire ingot
@@ -102,6 +114,7 @@
 * Durability: 1718
 * Mining speed: 8
 * Damage: 
+* Attack speed: 
 * Harvesting level: 3
 * Enchantment value: 42
 * Repair item: Saphire ingot
@@ -110,6 +123,7 @@
 * Durability: 1718
 * Mining speed: 8
 * Damage: 
+* Attack speed: 
 * Harvesting level: 3
 * Enchantment value: 42
 * Repair item: Saphire ingot
@@ -118,6 +132,7 @@
 * Durability: 1718
 * Mining speed: 8
 * Damage: 
+* Attack speed: 
 * Harvesting level: 3
 * Enchantment value: 42
 * Repair item: Saphire ingot
@@ -127,6 +142,7 @@
 * Durability: 3178
 * Mining speed: 10
 * Damage: 
+* Attack speed: 
 * Harvesting level: 5
 * Enchantment value: 26
 * Repair item: Limonite ingot
@@ -135,6 +151,7 @@
 * Durability: 3178
 * Mining speed: 10
 * Damage: 
+* Attack speed: 
 * Harvesting level: 5
 * Enchantment value: 26
 * Repair item: Limonite ingot
@@ -143,6 +160,7 @@
 * Durability: 3178
 * Mining speed: 10
 * Damage: 
+* Attack speed: 
 * Harvesting level: 5
 * Enchantment value: 26
 * Repair item: Limonite ingot
@@ -151,6 +169,7 @@
 * Durability: 3178
 * Mining speed: 10
 * Damage: 
+* Attack speed: 
 * Harvesting level: 5
 * Enchantment value: 26
 * Repair item: Limonite ingot
@@ -159,6 +178,7 @@
 * Durability: 3178
 * Mining speed: 10
 * Damage: 
+* Attack speed: 
 * Harvesting level: 5
 * Enchantment value: 26
 * Repair item: Limonite ingot
@@ -168,6 +188,7 @@
 * Durability: 4916
 * Mining speed: 10
 * Damage: 
+* Attack speed: 
 * Harvesting level: 4
 * Enchantment value: 12
 * Repair item: Rosite ingot
@@ -176,6 +197,7 @@
 * Durability: 4916
 * Mining speed: 10
 * Damage: 
+* Attack speed: 
 * Harvesting level: 4
 * Enchantment value: 12
 * Repair item: Rosite ingot
@@ -184,6 +206,7 @@
 * Durability: 4916
 * Mining speed: 10
 * Damage: 
+* Attack speed: 
 * Harvesting level: 4
 * Enchantment value: 12
 * Repair item: Rosite ingot
@@ -192,6 +215,7 @@
 * Durability: 4916
 * Mining speed: 10
 * Damage: 
+* Attack speed: 
 * Harvesting level: 4
 * Enchantment value: 12
 * Repair item: Rosite ingot
@@ -200,6 +224,7 @@
 * Durability: 4916
 * Mining speed: 10
 * Damage: 
+* Attack speed: 
 * Harvesting level: 4
 * Enchantment value: 12
 * Repair item: Rosite ingot
@@ -209,6 +234,7 @@
 * Durability: 7693
 * Mining speed: 11
 * Damage: 
+* Attack speed: 
 * Harvesting level: 4
 * Enchantment value: 17
 * Repair item: Polished rose quartz
@@ -217,6 +243,7 @@
 * Durability: 7693
 * Mining speed: 11
 * Damage: 
+* Attack speed: 
 * Harvesting level: 4
 * Enchantment value: 17
 * Repair item: Polished rose quartz
@@ -225,6 +252,7 @@
 * Durability: 7693
 * Mining speed: 11
 * Damage: 
+* Attack speed: 
 * Harvesting level: 4
 * Enchantment value: 17
 * Repair item: Polished rose quartz
@@ -233,6 +261,7 @@
 * Durability: 7693
 * Mining speed: 11
 * Damage: 
+* Attack speed: 
 * Harvesting level: 4
 * Enchantment value: 17
 * Repair item: Polished rose quartz
@@ -241,6 +270,7 @@
 * Durability: 7693
 * Mining speed: 11
 * Damage: 
+* Attack speed: 
 * Harvesting level: 4
 * Enchantment value: 17
 * Repair item: Polished rose quartz
@@ -250,6 +280,7 @@
 * Durability: 10770
 * Mining speed: 14
 * Damage: 
+* Attack speed: 
 * Harvesting level: 5
 * Enchantment value: 18
 * Repair item: No
@@ -258,6 +289,7 @@
 * Durability: 10770
 * Mining speed: 14
 * Damage: 
+* Attack speed: 
 * Harvesting level: 5
 * Enchantment value: 18
 * Repair item: No
@@ -266,6 +298,7 @@
 * Durability: 10770
 * Mining speed: 14
 * Damage: 
+* Attack speed: 
 * Harvesting level: 5
 * Enchantment value: 18
 * Repair item: No
@@ -274,6 +307,7 @@
 * Durability: 10770
 * Mining speed: 14
 * Damage: 
+* Attack speed: 
 * Harvesting level: 5
 * Enchantment value: 18
 * Repair item: No
@@ -282,6 +316,7 @@
 * Durability: 10770
 * Mining speed: 14
 * Damage: 
+* Attack speed: 
 * Harvesting level: 5
 * Enchantment value: 18
 * Repair item: No
@@ -291,6 +326,7 @@
 * Durability: 12924
 * Mining speed: 18
 * Damage: 
+* Attack speed: 
 * Harvesting level: 6
 * Enchantment value: 9
 * Repair item: Steel ingot
@@ -299,6 +335,7 @@
 * Durability: 12924
 * Mining speed: 18
 * Damage: 
+* Attack speed: 
 * Harvesting level: 6
 * Enchantment value: 9
 * Repair item: Steel ingot
@@ -307,6 +344,7 @@
 * Durability: 12924
 * Mining speed: 18
 * Damage: 
+* Attack speed: 
 * Harvesting level: 6
 * Enchantment value: 9
 * Repair item: Steel ingot
@@ -315,6 +353,7 @@
 * Durability: 12924
 * Mining speed: 18
 * Damage: 
+* Attack speed: 
 * Harvesting level: 6
 * Enchantment value: 9
 * Repair item: Steel ingot
@@ -323,6 +362,7 @@
 * Durability: 12924
 * Mining speed: 18
 * Damage: 
+* Attack speed: 
 * Harvesting level: 6
 * Enchantment value: 9
 * Repair item: Steel ingot
@@ -332,6 +372,7 @@
 * Durability: 16801
 * Mining speed: 15
 * Damage: 
+* Attack speed: 
 * Harvesting level: 5
 * Enchantment value: 56
 * Repair item: No
@@ -340,6 +381,7 @@
 * Durability: 16801
 * Mining speed: 15
 * Damage: 
+* Attack speed: 
 * Harvesting level: 5
 * Enchantment value: 56
 * Repair item: No
@@ -348,6 +390,7 @@
 * Durability: 16801
 * Mining speed: 15
 * Damage: 
+* Attack speed: 
 * Harvesting level: 5
 * Enchantment value: 56
 * Repair item: No
@@ -356,6 +399,7 @@
 * Durability: 16801
 * Mining speed: 15
 * Damage: 
+* Attack speed: 
 * Harvesting level: 5
 * Enchantment value: 56
 * Repair item: No
@@ -364,6 +408,7 @@
 * Durability: 16801
 * Mining speed: 15
 * Damage: 
+* Attack speed: 
 * Harvesting level: 5
 * Enchantment value: 56
 * Repair item: No
