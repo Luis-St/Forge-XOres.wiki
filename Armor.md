@@ -7,6 +7,7 @@
 * toughness: 
 * Knockback resistance: 
 * Repair item: 
+
 ### Chestplate
 * Durability: 
 * Defense: 
@@ -14,6 +15,7 @@
 * toughness: 
 * Knockback resistance: 
 * Repair item: 
+
 ### Leggings
 * Durability: 
 * Defense: 
@@ -21,6 +23,7 @@
 * toughness: 
 * Knockback resistance: 
 * Repair item: 
+
 ### Boots
 * Durability: 
 * Defense: 
@@ -28,6 +31,7 @@
 * toughness: 
 * Knockback resistance: 
 * Repair item: 
+
 ## Blazing
 ### Helmet
 * Durability: 
@@ -36,6 +40,7 @@
 * toughness: 
 * Knockback resistance: 
 * Repair item: 
+
 ### Chestplate
 * Durability: 
 * Defense: 
@@ -43,6 +48,7 @@
 * toughness: 
 * Knockback resistance: 
 * Repair item: 
+
 ### Leggings
 * Durability: 
 * Defense: 
@@ -50,6 +56,7 @@
 * toughness: 
 * Knockback resistance: 
 * Repair item: 
+
 ### Boots
 * Durability: 
 * Defense: 
@@ -57,6 +64,7 @@
 * toughness: 
 * Knockback resistance: 
 * Repair item: 
+
 ## Saphire
 ### Helmet
 * Durability: 
@@ -65,6 +73,7 @@
 * toughness: 
 * Knockback resistance: 
 * Repair item: 
+
 ### Chestplate
 * Durability: 
 * Defense: 
@@ -72,6 +81,7 @@
 * toughness: 
 * Knockback resistance: 
 * Repair item: 
+
 ### Leggings
 * Durability: 
 * Defense: 
@@ -79,6 +89,7 @@
 * toughness: 
 * Knockback resistance: 
 * Repair item: 
+
 ### Boots
 * Durability: 
 * Defense: 
@@ -86,6 +97,7 @@
 * toughness: 
 * Knockback resistance: 
 * Repair item: 
+
 ## Limonite
 ### Helmet
 * Durability: 
@@ -94,6 +106,7 @@
 * toughness: 
 * Knockback resistance: 
 * Repair item: 
+
 ### Chestplate
 * Durability: 
 * Defense: 
@@ -101,6 +114,7 @@
 * toughness: 
 * Knockback resistance: 
 * Repair item: 
+
 ### Leggings
 * Durability: 
 * Defense: 
@@ -108,6 +122,7 @@
 * toughness: 
 * Knockback resistance: 
 * Repair item: 
+
 ### Boots
 * Durability: 
 * Defense: 
@@ -115,6 +130,7 @@
 * toughness: 
 * Knockback resistance: 
 * Repair item: 
+
 ## Enderite
 ### Helmet
 * Durability: 
@@ -123,6 +139,7 @@
 * toughness: 
 * Knockback resistance: 
 * Repair item: 
+
 ### Chestplate
 * Durability: 
 * Defense: 
@@ -130,6 +147,7 @@
 * toughness: 
 * Knockback resistance: 
 * Repair item: 
+
 ### Leggings
 * Durability: 
 * Defense: 
@@ -137,6 +155,7 @@
 * toughness: 
 * Knockback resistance: 
 * Repair item: 
+
 ### Boots
 * Durability: 
 * Defense: 
@@ -144,6 +163,7 @@
 * toughness: 
 * Knockback resistance: 
 * Repair item: 
+
 ## Night
 ### Helmet
 * Durability: 
@@ -152,6 +172,7 @@
 * toughness: 
 * Knockback resistance: 
 * Repair item: 
+
 ### Chestplate
 * Durability: 
 * Defense: 
@@ -159,6 +180,7 @@
 * toughness: 
 * Knockback resistance: 
 * Repair item: 
+
 ### Leggings
 * Durability: 
 * Defense: 
@@ -166,6 +188,7 @@
 * toughness: 
 * Knockback resistance: 
 * Repair item: 
+
 ### Boots
 * Durability: 
 * Defense: 
