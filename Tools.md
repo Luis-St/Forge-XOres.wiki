@@ -1,4 +1,4 @@
-# Tools
+
 ## Jade
 ### Sword
 ### Pickaxe
