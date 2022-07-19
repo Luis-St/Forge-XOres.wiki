@@ -3,7 +3,7 @@
 ## Jade
 ### Helmet
 * Durability: 165
-* Defense: 
+* Defense: 2
 * Enchantment value: 10
 * toughness: 0.0
 * Knockback resistance: 0.0
@@ -11,7 +11,7 @@
 
 ### Chestplate
 * Durability: 240
-* Defense: 
+* Defense: 6
 * Enchantment value: 10
 * toughness: 0.0
 * Knockback resistance: 0.0
@@ -19,7 +19,7 @@
 
 ### Leggings
 * Durability: 225
-* Defense: 
+* Defense: 5
 * Enchantment value: 10
 * toughness: 0.0
 * Knockback resistance: 0.0
@@ -27,7 +27,7 @@
 
 ### Boots
 * Durability: 195
-* Defense: 
+* Defense: 2
 * Enchantment value: 10
 * toughness: 0.0
 * Knockback resistance: 0.0
@@ -36,7 +36,7 @@
 ## Blazing
 ### Helmet
 * Durability: 319
-* Defense: 
+* Defense: 3
 * Enchantment value: 9
 * toughness: 0.0
 * Knockback resistance: 0.0
@@ -44,7 +44,7 @@
 
 ### Chestplate
 * Durability: 464
-* Defense: 
+* Defense: 7
 * Enchantment value: 9
 * toughness: 0.0
 * Knockback resistance: 0.0
@@ -52,7 +52,7 @@
 
 ### Leggings
 * Durability: 435
-* Defense: 
+* Defense: 6
 * Enchantment value: 9
 * toughness: 0.0
 * Knockback resistance: 0.0
@@ -60,7 +60,7 @@
 
 ### Boots
 * Durability: 377
-* Defense: 
+* Defense: 2
 * Enchantment value: 9
 * toughness: 0.0
 * Knockback resistance: 0.0
@@ -69,7 +69,7 @@
 ## Saphire
 ### Helmet
 * Durability: 385
-* Defense: 
+* Defense: 3
 * Enchantment value: 12
 * toughness: 2.0
 * Knockback resistance: 0.1
@@ -77,7 +77,7 @@
 
 ### Chestplate
 * Durability: 560
-* Defense: 
+* Defense: 8
 * Enchantment value: 12
 * toughness: 2.0
 * Knockback resistance: 0.1
@@ -85,7 +85,7 @@
 
 ### Leggings
 * Durability: 525
-* Defense: 
+* Defense: 6
 * Enchantment value: 12
 * toughness: 2.0
 * Knockback resistance: 0.1
@@ -93,7 +93,7 @@
 
 ### Boots
 * Durability: 455
-* Defense: 
+* Defense: 3
 * Enchantment value: 12
 * toughness: 2.0
 * Knockback resistance: 0.1
@@ -102,7 +102,7 @@
 ## Limonite
 ### Helmet
 * Durability: 484
-* Defense: 
+* Defense: 4
 * Enchantment value: 15
 * toughness: 3.0
 * Knockback resistance: 0.2
@@ -110,7 +110,7 @@
 
 ### Chestplate
 * Durability: 704
-* Defense: 
+* Defense: 9
 * Enchantment value: 15
 * toughness: 3.0
 * Knockback resistance: 0.2
@@ -118,7 +118,7 @@
 
 ### Leggings
 * Durability: 660
-* Defense: 
+* Defense: 5
 * Enchantment value: 15
 * toughness: 3.0
 * Knockback resistance: 0.2
@@ -126,7 +126,7 @@
 
 ### Boots
 * Durability: 572
-* Defense: 
+* Defense: 4
 * Enchantment value: 15
 * toughness: 3.0
 * Knockback resistance: 0.2
@@ -135,7 +135,7 @@
 ## Enderite
 ### Helmet
 * Durability: 561
-* Defense: 
+* Defense: 6
 * Enchantment value: 26
 * toughness: 5.0
 * Knockback resistance: 0.3
@@ -143,7 +143,7 @@
 
 ### Chestplate
 * Durability: 816
-* Defense: 
+* Defense: 12
 * Enchantment value: 26
 * toughness: 5.0
 * Knockback resistance: 0.3
@@ -151,7 +151,7 @@
 
 ### Elytra chestplate
 * Durability: 816
-* Defense: 
+* Defense: 12
 * Enchantment value: 26
 * toughness: 5.0
 * Knockback resistance: 0.3
@@ -159,7 +159,7 @@
 
 ### Leggings
 * Durability: 765
-* Defense: 
+* Defense: 8
 * Enchantment value: 26
 * toughness: 5.0
 * Knockback resistance: 0.3
@@ -167,7 +167,7 @@
 
 ### Boots
 * Durability: 663
-* Defense: 
+* Defense: 6
 * Enchantment value: 26
 * toughness: 5.0
 * Knockback resistance: 0.3
@@ -176,7 +176,7 @@
 ## Night
 ### Helmet
 * Durability: 649
-* Defense: 
+* Defense: 7
 * Enchantment value: 35
 * toughness: 8.0
 * Knockback resistance: 0.4
@@ -184,7 +184,7 @@
 
 ### Chestplate
 * Durability: 944
-* Defense: 
+* Defense: 15
 * Enchantment value: 35
 * toughness: 8.0
 * Knockback resistance: 0.4
@@ -192,7 +192,7 @@
 
 ### Elytra chestplate
 * Durability: 944
-* Defense: 
+* Defense: 15
 * Enchantment value: 35
 * toughness: 8.0
 * Knockback resistance: 0.4
@@ -200,7 +200,7 @@
 
 ### Leggings
 * Durability: 885
-* Defense: 
+* Defense: 11
 * Enchantment value: 35
 * toughness: 8.0
 * Knockback resistance: 0.4
@@ -208,7 +208,7 @@
 
 ### Boots
 * Durability: 767
-* Defense: 
+* Defense: 7
 * Enchantment value: 35
 * toughness: 8.0
 * Knockback resistance: 0.4
