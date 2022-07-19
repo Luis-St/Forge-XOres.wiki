@@ -4,198 +4,214 @@
 
 ## Jade
 ### Helmet
-* Durability: 
+* Durability: 165
 * Defense: 
-* Enchantment value: 
-* toughness: 
-* Knockback resistance: 
-* Repair item: 
+* Enchantment value: 10
+* toughness: 0.0
+* Knockback resistance: 0.0
+* Repair item: jade ingot
 
 ### Chestplate
-* Durability: 
+* Durability: 240
 * Defense: 
-* Enchantment value: 
-* toughness: 
-* Knockback resistance: 
-* Repair item: 
+* Enchantment value: 10
+* toughness: 0.0
+* Knockback resistance: 0.0
+* Repair item: jade ingot
 
 ### Leggings
-* Durability: 
+* Durability: 225
 * Defense: 
-* Enchantment value: 
-* toughness: 
-* Knockback resistance: 
-* Repair item: 
+* Enchantment value: 10
+* toughness: 0.0
+* Knockback resistance: 0.0
+* Repair item: jade ingot
 
 ### Boots
-* Durability: 
+* Durability: 195
 * Defense: 
-* Enchantment value: 
-* toughness: 
-* Knockback resistance: 
-* Repair item: 
+* Enchantment value: 10
+* toughness: 0.0
+* Knockback resistance: 0.0
+* Repair item: jade ingot
 
 ## Blazing
 ### Helmet
-* Durability: 
+* Durability: 319
 * Defense: 
-* Enchantment value: 
-* toughness: 
-* Knockback resistance: 
-* Repair item: 
+* Enchantment value: 9
+* toughness: 0.0
+* Knockback resistance: 0.0
+* Repair item: Blazing ingot
 
 ### Chestplate
-* Durability: 
+* Durability: 464
 * Defense: 
-* Enchantment value: 
-* toughness: 
-* Knockback resistance: 
-* Repair item: 
+* Enchantment value: 9
+* toughness: 0.0
+* Knockback resistance: 0.0
+* Repair item: Blazing ingot
 
 ### Leggings
-* Durability: 
+* Durability: 435
 * Defense: 
-* Enchantment value: 
-* toughness: 
-* Knockback resistance: 
-* Repair item: 
+* Enchantment value: 9
+* toughness: 0.0
+* Knockback resistance: 0.0
+* Repair item: Blazing ingot
 
 ### Boots
-* Durability: 
+* Durability: 377
 * Defense: 
-* Enchantment value: 
-* toughness: 
-* Knockback resistance: 
-* Repair item: 
+* Enchantment value: 9
+* toughness: 0.0
+* Knockback resistance: 0.0
+* Repair item: Blazing ingot
 
 ## Saphire
 ### Helmet
-* Durability: 
+* Durability: 385
 * Defense: 
-* Enchantment value: 
-* toughness: 
-* Knockback resistance: 
-* Repair item: 
+* Enchantment value: 12
+* toughness: 2.0
+* Knockback resistance: 0.1
+* Repair item: Saphire ingot
 
 ### Chestplate
-* Durability: 
+* Durability: 560
 * Defense: 
-* Enchantment value: 
-* toughness: 
-* Knockback resistance: 
-* Repair item: 
+* Enchantment value: 12
+* toughness: 2.0
+* Knockback resistance: 0.1
+* Repair item: Saphire ingot
 
 ### Leggings
-* Durability: 
+* Durability: 525
 * Defense: 
-* Enchantment value: 
-* toughness: 
-* Knockback resistance: 
-* Repair item: 
+* Enchantment value: 12
+* toughness: 2.0
+* Knockback resistance: 0.1
+* Repair item: Saphire ingot
 
 ### Boots
-* Durability: 
+* Durability: 455
 * Defense: 
-* Enchantment value: 
-* toughness: 
-* Knockback resistance: 
-* Repair item: 
+* Enchantment value: 12
+* toughness: 2.0
+* Knockback resistance: 0.1
+* Repair item: Saphire ingot
 
 ## Limonite
 ### Helmet
-* Durability: 
+* Durability: 484
 * Defense: 
-* Enchantment value: 
-* toughness: 
-* Knockback resistance: 
-* Repair item: 
+* Enchantment value: 15
+* toughness: 3.0
+* Knockback resistance: 0.2
+* Repair item: Limonite ingot
 
 ### Chestplate
-* Durability: 
+* Durability: 704
 * Defense: 
-* Enchantment value: 
-* toughness: 
-* Knockback resistance: 
-* Repair item: 
+* Enchantment value: 15
+* toughness: 3.0
+* Knockback resistance: 0.2
+* Repair item: Limonite ingot
 
 ### Leggings
-* Durability: 
+* Durability: 660
 * Defense: 
-* Enchantment value: 
-* toughness: 
-* Knockback resistance: 
-* Repair item: 
+* Enchantment value: 15
+* toughness: 3.0
+* Knockback resistance: 0.2
+* Repair item: Limonite ingot
 
 ### Boots
-* Durability: 
+* Durability: 572
 * Defense: 
-* Enchantment value: 
-* toughness: 
-* Knockback resistance: 
-* Repair item: 
+* Enchantment value: 15
+* toughness: 3.0
+* Knockback resistance: 0.2
+* Repair item: Limonite ingot
 
 ## Enderite
 ### Helmet
-* Durability: 
+* Durability: 561
 * Defense: 
-* Enchantment value: 
-* toughness: 
-* Knockback resistance: 
-* Repair item: 
+* Enchantment value: 26
+* toughness: 5.0
+* Knockback resistance: 0.3
+* Repair item: No
 
 ### Chestplate
-* Durability: 
+* Durability: 816
 * Defense: 
-* Enchantment value: 
-* toughness: 
-* Knockback resistance: 
-* Repair item: 
+* Enchantment value: 26
+* toughness: 5.0
+* Knockback resistance: 0.3
+* Repair item: No
+
+### Elytra chestplate
+* Durability: 816
+* Defense: 
+* Enchantment value: 26
+* toughness: 5.0
+* Knockback resistance: 0.3
+* Repair item: No
 
 ### Leggings
-* Durability: 
+* Durability: 765
 * Defense: 
-* Enchantment value: 
-* toughness: 
-* Knockback resistance: 
-* Repair item: 
+* Enchantment value: 26
+* toughness: 5.0
+* Knockback resistance: 0.3
+* Repair item: No
 
 ### Boots
-* Durability: 
+* Durability: 663
 * Defense: 
-* Enchantment value: 
-* toughness: 
-* Knockback resistance: 
-* Repair item: 
+* Enchantment value: 26
+* toughness: 5.0
+* Knockback resistance: 0.3
+* Repair item: No
 
 ## Night
 ### Helmet
-* Durability: 
+* Durability: 649
 * Defense: 
-* Enchantment value: 
-* toughness: 
-* Knockback resistance: 
-* Repair item: 
+* Enchantment value: 35
+* toughness: 8.0
+* Knockback resistance: 0.4
+* Repair item: No
 
 ### Chestplate
-* Durability: 
+* Durability: 944
 * Defense: 
-* Enchantment value: 
-* toughness: 
-* Knockback resistance: 
-* Repair item: 
+* Enchantment value: 35
+* toughness: 8.0
+* Knockback resistance: 0.4
+* Repair item: No 
+
+### Elytra chestplate
+* Durability: 944
+* Defense: 
+* Enchantment value: 35
+* toughness: 8.0
+* Knockback resistance: 0.4
+* Repair item: No
 
 ### Leggings
-* Durability: 
+* Durability: 885
 * Defense: 
-* Enchantment value: 
-* toughness: 
-* Knockback resistance: 
-* Repair item: 
+* Enchantment value: 35
+* toughness: 8.0
+* Knockback resistance: 0.4
+* Repair item: No
 
 ### Boots
-* Durability: 
+* Durability: 767
 * Defense: 
-* Enchantment value: 
-* toughness: 
-* Knockback resistance: 
-* Repair item: 
+* Enchantment value: 35
+* toughness: 8.0
+* Knockback resistance: 0.4
+* Repair item: No
