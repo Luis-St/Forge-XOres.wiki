@@ -1,7 +1,5 @@
 # Armor
 
-**TODO**: Add Elytra chestplate stats
-
 ## Jade
 ### Helmet
 * Durability: 165
