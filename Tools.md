@@ -1,7 +1,5 @@
 # Tools
 
-**TODO**: Add Shield, Bow and Crossbow stats
-
 ## Jade
 ### Sword
 * Durability: 190
