@@ -1,3 +1,3 @@
 ### [Ore generation](https://github.com/Luis-st/Forge-XOres/wiki/Ore-Generation#ore-generation)
 ### [Tools](https://github.com/Luis-st/Forge-XOres/wiki/Tools#tools)
-### [Armors](https://github.com/Luis-st/Forge-XOres/wiki/Armor#armor)
+### [Armors](https://github.com/Luis-st/Forge-XOres/wiki/Armor#armors)
