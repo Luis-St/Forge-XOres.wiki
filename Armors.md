@@ -1,4 +1,4 @@
-# Armor
+# Armors
 
 ## Jade
 ### Helmet
