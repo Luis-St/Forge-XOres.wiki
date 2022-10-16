@@ -187,7 +187,7 @@
 * Enchantment value: 26
 * Repair item: Limonite ingot
 
-## Rosite
+## Rosite (version 2.2 or below)
 ### Sword
 * Durability: 4916
 * Mining speed: 10
