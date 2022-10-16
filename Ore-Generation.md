@@ -82,7 +82,7 @@
 * Mining height: below -56
 
 
-## Rosite Ore
+## Rosite Ore (version 2.2 or below)
 ### Rare
 * Biome: all
 * Vine size: 2
