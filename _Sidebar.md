@@ -3,3 +3,4 @@
 ### [Tools](https://github.com/Luis-st/Forge-XOres/wiki/Tools#tools)
 ### [Armors](https://github.com/Luis-st/Forge-XOres/wiki/Armors#armor)
 ### [Armor abilities](https://github.com/Luis-st/Forge-XOres/wiki/Armor-abilities)
+### [Change log](https://github.com/Luis-st/Forge-XOres/wiki/Change-log)
